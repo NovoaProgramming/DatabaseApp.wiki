@@ -1,5 +1,7 @@
 Welcome to the DatabaseApp wiki! Here are some samples of this application working.
 
+For a video with commentary, instead of the below GIF's, see this link: https://drive.google.com/open?id=1cgjOe1Ky-ZM83maIgpPkg5TxMqdRL6_j
+
 Here you can see the log in and log out feature of the application.
 [![https://gyazo.com/7c8d482a16e16a799fb7ac760b82f85b](https://i.gyazo.com/7c8d482a16e16a799fb7ac760b82f85b.gif)](https://gyazo.com/7c8d482a16e16a799fb7ac760b82f85b)
 
